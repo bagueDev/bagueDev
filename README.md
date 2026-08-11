@@ -34,7 +34,7 @@ Modularer KI‑Hub, Terminal‑Engine, lokale KI‑Pipelines.
 → **[VINCENT MCP](ca://s?q=VINCENT_MCP_Launcher_Erkl%C3%A4ren)**
 
 ### Vega56/64 LLAMA.cpp Launcher  
-macOS‑optimierter Launcher für LLAMA.cpp auf Vega‑GPUs.  
+macOS INTEL !!! ‑optimierter Launcher für LLAMA.cpp auf Vega‑GPUs.  
 Vulkan‑Fixes, GPU‑Offload, stabile Presets.  
 → **[LLAMA Launcher](ca://s?q=LLAMA_cpp_Auto_Launcher)**
 

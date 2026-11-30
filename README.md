@@ -1,21 +1,18 @@
-## 🛠️ Tech‑Stack & Badges
-
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![AMD](https://img.shields.io/badge/AMD-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
-![Vulkan](https://img.shields.io/badge/Vulkan-AC1E2D?style=for-the-badge&logo=vulkan&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![LLAMA.cpp](https://img.shields.io/badge/LLAMA.cpp-FF6F00?style=for-the-badge&logo=llama&logoColor=white)
-![HTML](https://img.shields.io/badge/UI-HTML%2FJS-e34c26?logo=html5&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-supported-blueviolet)
-![Status](https://img.shields.io/badge/status-active-brightgreen)
-
-
-
 # 🌐 bagueDev – Creator‑Engineering ohne Bullshit
 
 > **Creator‑Engineering · Workflows · Automationen · Mini‑Tools · Benchmarks**  
 > Technik, die du **beherrschst**, nicht nur benutzt.
+
+![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![AMD](https://img.shields.io/badge/AMD-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
+![Vulkan](https://img.shields.io/badge/Vulkan-AC1E2D?style=for-the-badge&logo=vulkan&logoColor=white)
+![LLAMA.cpp](https://img.shields.io/badge/LLAMA.cpp-FF6F00?style=for-the-badge&logo=llama&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-supported-blueviolet)
+![Status](https://img.shields.io/badge/status-active-brightgreen)
 
 ---
 
@@ -28,41 +25,52 @@ Mein Fokus: **lokale KI**, **alte Hardware sinnvoll nutzen**, **Zero‑Cloud‑P
 
 ## 🔧 Projekte
 
-### V.I.N.CENT MCP Launcher  
+### 🖥️ Lokale KI & alte Hardware
+
+#### [Vega56/64 LLAMA.cpp Launcher](https://github.com/bagueDev/Vega56-64-MacOs-LLAMA.CPP-Launcher)
+Web‑Launcher für llama.cpp auf **macOS Intel mit AMD Vega 56/64 als eGPU** (z. B. Razer Core X) – Vulkan/MoltenVK, Chat mit Token‑Monitor und Sensoren, Speicher‑Prognose vor dem Laden, Chat‑Vorlagen aus dem GGUF.  
+Auf der Vega 56: **675 Token/s** Prompt‑Verarbeitung, **27 Token/s** Generierung – mit [Messprotokoll](https://github.com/bagueDev/Vega56-64-MacOs-LLAMA.CPP-Launcher/blob/main/BENCHMARKS.md).
+
+#### [VegaPPT – Vega Power Limit für macOS Intel](https://github.com/bagueDev/Vega-Power-Limit-macOS-Intel) 🆕
+Das Power‑Limit der Vega 56/64 unter macOS setzen – bisher gab es dafür nichts (unter Linux: LACT).  
+Kext + Menüleisten‑App + CLI, Profile **LLM 135 W · Spiele 200 W · Leise 110 W**. Damit laufen llama.cpp und Draw Things stabil, statt dass die Karte unter Dauerlast vom PCIe‑Bus fällt.
+
+#### [V.I.N.CENT](https://github.com/bagueDev/V.I.N.CENT)
 *Virtual Information Network · Centralized Executive Neural Terminal*  
-Modularer KI‑Hub, Terminal‑Engine, lokale KI‑Pipelines.  
-→ **[VINCENT MCP](ca://s?q=VINCENT_MCP_Launcher_Erkl%C3%A4ren)**
+Lokale KI mit Browser‑Steuerung, 50+ MCP‑Tools, Agenten ohne Cloud – llama.cpp komfortabel bedienen. Linux (CUDA, Vulkan, ARM64).
 
-### Vega56/64 LLAMA.cpp Launcher  
-macOS INTEL !!! ‑optimierter Launcher für LLAMA.cpp auf Vega‑eGPUs /zb. Razor Core X.  
-Vulkan‑Fixes, GPU‑Offload, stabile Presets.  
-→ **[LLAMA Launcher](ca://s?q=LLAMA_cpp_Auto_Launcher)**
+### 🎧 Creator‑Tools
 
-### Creator‑Workflows  
-Automationen, Tools, Setups für Creator, Devs und KI‑Nerds.  
-→ **[Creator‑Workflows](ca://s?q=Creator_Workflows)**
+#### [DJ‑GADGET‑AI‑SUITE‑PRO](https://github.com/bagueDev/DJ-GADGET-AI-SUITE-PRO) · [Website](https://baguedev.github.io/DJ-GADGET-AI-SUITE-PRO/)
+Kostenlose Open‑Source‑Toolbox für DJs und Produzenten auf macOS: BPM‑ und Tonart‑Analyse, Sampler, Stem‑Separation, Transkription, MIDI‑ und Melodie‑Generator und ein lokaler LLM‑Chat. **100 % offline.**
 
-### DJ‑GADGET‑AI‑SUITE‑PRO  
-Lokale AI‑Audio‑Workstation – *Platinum Engine*.  
-100% offline, zero‑cloud, unlimited workflow.  
-→ **[DJ Gadget AI Suite](ca://s?q=DJ_Gadget_AI_Suite_Pro)**
+#### Creator‑Workflows
+Automationen, Tools und Setups für Creator, Devs und KI‑Nerds.
+
+### 🐧 Linux‑Fixes
+
+#### [ubuntu-thumbnail-fix](https://github.com/bagueDev/ubuntu-thumbnail-fix)
+Vorschaubilder für CR2, HEIC, MP4 und mehr unter Ubuntu 22.04 in Nemo/Nautilus aktivieren.
+
+#### [TR-Assassin-X-120R-DigitalUI_CLI](https://github.com/bagueDev/TR-Assassin-X-120R-DigitalUI_CLI)
+Temperaturanzeige auf dem Display des Thermalright‑CPU‑Kühlers unter Linux – angepasst für den Peerless Assassin 120 D, mit CLI‑Oberfläche (Fork).
 
 ---
 
 ## ♻️ Low‑Budget Philosophie
 
-### Die Realität  
+### Die Realität
 Nicht jeder hat eine 5090, 128 GB RAM oder ein KI‑Cluster.  
 Viele nutzen ältere Laptops, gebrauchte Workstations oder Mini‑PCs.
 
-### Unsere Philosophie  
-- Läuft auf **alter Hardware**  
-- Läuft **ohne GPU**  
-- Läuft **ohne Cloud**  
-- Läuft **ohne 20 GB Dependencies**  
+### Unsere Philosophie
+- Läuft auf **alter Hardware**
+- Läuft **ohne GPU**
+- Läuft **ohne Cloud**
+- Läuft **ohne 20 GB Dependencies**
 - Läuft auch noch **in 10 Jahren**
 
-### Warum das wichtig ist  
+### Warum das wichtig ist
 Software wird jedes Jahr schwerer, nicht leichter.  
 Wir drehen den Trend um: **leichte Tools, klare Workflows, echte Kontrolle.**
 
@@ -70,26 +78,27 @@ Wir drehen den Trend um: **leichte Tools, klare Workflows, echte Kontrolle.**
 
 ## 🔒 Datenschutz & Kontrolle
 
-- 100% **lokal**  
-- Keine **Cloud**  
-- Keine **Telemetrie**  
-- Keine **API‑Keys**  
+- 100% **lokal**
+- Keine **Cloud**
+- Keine **Telemetrie**
+- Keine **API‑Keys**
 - Keine **versteckten Calls**
 
 **Du behältst die Kontrolle. Nicht Big Tech.**
 
 ---
 
-## 🎥 YouTube: bagueDEV
+## 🎥 YouTube: [bagueDev](https://www.youtube.com/@bagueDev)
 
 Tech‑Videos, KI‑Workflows, Benchmarks, Tools, Creator‑Engineering.  
 Kurz, klar, direkt.
 
+---
+
 ## 🎖️ Projekt‑Badges
 
-![LLAMA.cpp](https://img.shields.io/badge/LLAMA.cpp-FF6F00?style=for-the-badge&logo=llama&logoColor=white)
-![Vega56/64](https://img.shields.io/badge/AMD_Vega_56/64-ED1C24?style=for-the-badge&logo=amd&logoColor=white)
-![macOS Launcher](https://img.shields.io/badge/macOS_Launcher-000000?style=for-the-badge&logo=apple&logoColor=white)
-![DJ‑GADGET‑AI‑SUITE‑PRO](https://img.shields.io/badge/DJ_Gadget_AI_Suite_Pro-8A2BE2?style=for-the-badge&logo=soundcloud&logoColor=white)
-![V.I.N.CENT MCP](https://img.shields.io/badge/V.I.N.CENT_MCP-1E90FF?style=for-the-badge&logo=terminal&logoColor=white)
-![Creator‑Workflows](https://img.shields.io/badge/Creator_Workflows-00A86B?style=for-the-badge&logo=github&logoColor=white)
+[![Vega LLAMA.cpp Launcher](https://img.shields.io/badge/Vega_LLAMA.cpp_Launcher-FF6F00?style=for-the-badge&logo=llama&logoColor=white)](https://github.com/bagueDev/Vega56-64-MacOs-LLAMA.CPP-Launcher)
+[![VegaPPT](https://img.shields.io/badge/VegaPPT_Power_Limit-ED1C24?style=for-the-badge&logo=amd&logoColor=white)](https://github.com/bagueDev/Vega-Power-Limit-macOS-Intel)
+[![V.I.N.CENT](https://img.shields.io/badge/V.I.N.CENT_MCP-1E90FF?style=for-the-badge&logo=gnometerminal&logoColor=white)](https://github.com/bagueDev/V.I.N.CENT)
+[![DJ-GADGET-AI-SUITE-PRO](https://img.shields.io/badge/DJ_Gadget_AI_Suite_Pro-8A2BE2?style=for-the-badge&logo=soundcloud&logoColor=white)](https://github.com/bagueDev/DJ-GADGET-AI-SUITE-PRO)
+[![ubuntu-thumbnail-fix](https://img.shields.io/badge/Ubuntu_Thumbnail_Fix-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/bagueDev/ubuntu-thumbnail-fix)

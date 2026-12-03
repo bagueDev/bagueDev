@@ -37,6 +37,9 @@ Auf der Vega 56: **675 Token/s** Prompt‑Verarbeitung, **27 Token/s** Generieru
 Das Power‑Limit der Vega 56/64 unter macOS setzen – bisher gab es dafür nichts (unter Linux: LACT).  
 Kext + Menüleisten‑App + CLI, Profile **LLM 135 W · Spiele 200 W · Leise 110 W**. Damit laufen llama.cpp und Draw Things stabil, statt dass die Karte unter Dauerlast vom PCIe‑Bus fällt.
 
+#### [Jarvis Edition](https://github.com/bagueDev/JARVIS-Edition) 🆕
+Lokaler KI‑Assistent für **Linux** auf Basis von llama.cpp: Chat mit 71 Tools, RAG und Langzeit‑Gedächtnis, Spracheingabe, Desktop‑App und auf Wunsch Rückfrage vor Aktionen. Projekte analysieren, Code schreiben, HTML‑Animationen als MP4 rendern. Modell, Gedächtnis und Daten bleiben auf deinem Rechner. Getestet unter Ubuntu 22.04 mit NVIDIA/CUDA.
+
 #### [V.I.N.CENT](https://github.com/bagueDev/V.I.N.CENT)
 *Virtual Information Network · Centralized Executive Neural Terminal*  
 Lokale KI mit Browser‑Steuerung, 50+ MCP‑Tools, Agenten ohne Cloud – llama.cpp komfortabel bedienen. Linux (CUDA, Vulkan, ARM64).
@@ -80,11 +83,10 @@ Wir drehen den Trend um: **leichte Tools, klare Workflows, echte Kontrolle.**
 
 ## 🔒 Datenschutz & Kontrolle
 
-- 100% **lokal**
-- Keine **Cloud**
-- Keine **Telemetrie**
-- Keine **API‑Keys**
-- Keine **versteckten Calls**
+- Modelle und Daten bleiben **lokal**
+- Keine **Cloud‑KI**, kein **Konto**
+- Ins Netz gehen **Web‑Funktionen**, Installation und Modell‑Downloads
+- **API‑Keys** sind optional, etwa für die Tavily‑Suche
 
 **Du behältst die Kontrolle. Nicht Big Tech.**
 
@@ -101,6 +103,7 @@ Kurz, klar, direkt.
 
 [![Vega LLAMA.cpp Launcher](https://img.shields.io/badge/Vega_LLAMA.cpp_Launcher-FF6F00?style=for-the-badge&logo=llama&logoColor=white)](https://github.com/bagueDev/Vega56-64-MacOs-LLAMA.CPP-Launcher)
 [![VegaPPT](https://img.shields.io/badge/VegaPPT_Power_Limit-ED1C24?style=for-the-badge&logo=amd&logoColor=white)](https://github.com/bagueDev/Vega-Power-Limit-macOS-Intel)
+[![Jarvis Edition](https://img.shields.io/badge/Jarvis_Edition-2563EB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/bagueDev/JARVIS-Edition)
 [![V.I.N.CENT](https://img.shields.io/badge/V.I.N.CENT_MCP-1E90FF?style=for-the-badge&logo=gnometerminal&logoColor=white)](https://github.com/bagueDev/V.I.N.CENT)
 [![DJ-GADGET-AI-SUITE-PRO](https://img.shields.io/badge/DJ_Gadget_AI_Suite_Pro-8A2BE2?style=for-the-badge&logo=soundcloud&logoColor=white)](https://github.com/bagueDev/DJ-GADGET-AI-SUITE-PRO)
 [![ubuntu-thumbnail-fix](https://img.shields.io/badge/Ubuntu_Thumbnail_Fix-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/bagueDev/ubuntu-thumbnail-fix)
